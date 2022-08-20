@@ -1,4 +1,3 @@
-## Wiki
 Welcome to the PlayerStatsExpansion wiki!
 
 &nbsp;
