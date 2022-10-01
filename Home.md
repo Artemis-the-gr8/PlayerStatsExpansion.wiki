@@ -16,6 +16,17 @@ Welcome to the PlayerStatsExpansion wiki!
 </details>
 
 <details>
+  <summary>My placeholder just shows "-"</summary>
+
+>**Solution:**  
+>This means you are trying to request a top-statistic that does not exist (for example top number 25 when you only have 20 players).
+
+>**Explanation:**  
+>If there aer 15 players that have jumped on this server, the top-list for "jump" will be 15 lines long. If you request "top:16", you will see "-" until another player starts jumping, at which point that player will appear on number 16 instead of the dash.
+
+</details>
+
+<details>
   <summary>I get a NoClassDefFoundException in my console</summary>
 
 >**Solution:**    
