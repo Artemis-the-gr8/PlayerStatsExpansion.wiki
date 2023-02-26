@@ -22,8 +22,18 @@ Welcome to the PlayerStatsExpansion wiki!
 >This means you are trying to request a top-statistic that does not exist (for example top number 25 when you only have 20 players).
 
 >**Explanation:**  
->If there aer 15 players that have jumped on this server, the top-list for "jump" will be 15 lines long. If you request "top:16", you will see "-" until another player starts jumping, at which point that player will appear on number 16 instead of the dash.
+>If there are 15 players that have jumped on this server, the top-list for "jump" will be 15 lines long. If you request "top:16", you will see "-" until another player starts jumping, at which point that player will appear on number 16 instead of the dash.
 
+</details>
+
+<details>
+  <summary>The number in my placeholder is 0 or "-" when it shouldn't be</summary>
+
+>**Solution:**
+>Try doing `/statreload` and `/papi reload`
+
+>**Explanation:**
+> The number not showing correctly can happen if the cache hasn't properly updated, for example if you change any of PlayerStats' settings without reloading the placeholders afterwards. 
 </details>
 
 <details>
